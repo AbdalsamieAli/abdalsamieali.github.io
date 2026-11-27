@@ -335,9 +335,30 @@
             "url": "/posts/no26.html",
             "nodiscripte": 1,
             "index": 25,
-            "content":	"I’m pleased to share one of my practical projects: a collection of electrical circuit simulations and filter designs performed using LTspice.<br><br>The project focuses on understanding circuit behavior, analyzing transient responses, and exploring the frequency response of different filter configurations.<br><br>🔹 Circuit Analysis<br><br>- First-order DC RC circuits.<br>- Second-order DC series RLC circuits.<br>- Second-order DC parallel RLC circuits.<br><br>🔹 Passive Filter Design<br><br>- RC Low-Pass Filter.<br>- RC High-Pass Filter.<br>- RLC Band-Pass Filter.<br><br>🔹 Active Filter Design<br><br>- First-order Active Low-Pass Filter.<br>- First-order Active High-Pass Filter.<br>- Active Band-Pass Filter.<br><br>🎯 Project Objectives<br><br>- Analyze voltage and current responses.<br>- Understand transient and steady-state behavior.<br>- Investigate filter frequency responses using Bode plots.<br>- Verify theoretical calculations through simulation.<br>- Strengthen practical skills in electrical circuit analysis.<br><br>Through this project, I aimed to connect theoretical concepts from electrical circuit theory with practical simulation results.<br><br>🔗 Explore the project on GitHub:<br><a href=\"https://github.com/AbdalsamieAli/LTSpice-CircuitAnalysis\">Electrical Circuit Analysis & Filter Design Using LTspice</a><br>",
+            "content":	"I’m pleased to share one of my practical projects: a collection of electrical circuit simulations and filter designs performed using LTspice.<br><br>The project focuses on understanding circuit behavior, analyzing transient responses, and exploring the frequency response of different filter configurations.<br><br>• Circuit Analysis<br><br>- First-order DC RC circuits.<br>- Second-order DC series RLC circuits.<br>- Second-order DC parallel RLC circuits.<br><br>• Passive Filter Design<br><br>- RC Low-Pass Filter.<br>- RC High-Pass Filter.<br>- RLC Band-Pass Filter.<br><br>• Active Filter Design<br><br>- First-order Active Low-Pass Filter.<br>- First-order Active High-Pass Filter.<br>- Active Band-Pass Filter.<br><br>🎯 Project Objectives<br><br>- Analyze voltage and current responses.<br>- Understand transient and steady-state behavior.<br>- Investigate filter frequency responses using Bode plots.<br>- Verify theoretical calculations through simulation.<br>- Strengthen practical skills in electrical circuit analysis.<br><br>Through this project, I aimed to connect theoretical concepts from electrical circuit theory with practical simulation results.<br><br>🔗 Explore the project on GitHub:<br><a href=\"https://github.com/AbdalsamieAli/LTSpice-CircuitAnalysis\">Electrical Circuit Analysis & Filter Design Using LTspice</a><br>",
 
 	    "Recommendations": [3, 17, 6, 8, 0]
+
+	}, {	
+
+	    "date":"2026-11-18",
+            "title": "66/11 kV Substation Protection Scheme",
+            "url": "/posts/no27.html",
+            "nodiscripte": 0,
+            "index": 26,
+            "content":	"I'm happy to share one of my practial projects: 66/11 kV Substation Protection & Coordination Scheme.<br><br>In this project, Idesigned and tested comprehensive protection scheme using Siemens relays, focusing on two main challenges: Differential Protection and Overcurrent Coordination.<br><img style='margin: .2em;  max-height: 600px;' src='../img/271.png' width='100%' ><br><br>Experimental Setup:<br> * Transformer & Busbar Protection:<br>Implemented Differential Protection (87T/87B) using the Siemens 7UT633/635 relay.<br> * Feeder & Backup Protection: <br>Used the Siemens 7SJ80 relays for Feeder Overcurrent (50N/51P).<br> * Overcurrent Coordination:<br>Feeders (Load1/Load2) coordinated with transformer overcurrent element.<br> * Ground/Neutral Coordination (50G/50N):<br>Coordinate the Transformer Ground Instantaneous (50G) element and Feeder Neutral Instantaneous (50N) elements.<br><img style='margin: .2em;  max-height: 600px;' src='../img/272.png' width='100%' ><br><br>Sumulating protection grading and ensuring selectivity is one of the most fascinating (and tricky!) parts of power system protection engineering. Also I wrote this python script that calculate the triptime of overcurrent relay according to IEC 60255 Standard Characteristics<br><br>View the code: <a href=\"https://github.com/AbdalsamieAli/Algorithms/tree/main/IDMT\">here</a><br><br>",
+
+	    "Recommendations": []
+
+	}, {
+	    "date":"2026-11-25",
+            "title": "Transformer Victor Group",
+            "url": "/posts/no28.html",
+            "nodiscripte": 0,
+            "index": 27,
+            "content":	"A classification that describes the electrical connection of a transformer's primary and secondary windings (star, delta), as well as the phase displacement between their corresponding line voltages.<br><br>It is represented by a combination of letters and a clock number, such as Dyn11. <br><br>This number represent the phase shift between the high and low voltages in a clock phase analogy, The voltage vector of the high voltage winding is assumed to be always pointing to the 12 o'clock as fixed refinance point.<br><br><img style='margin: .2em;  max-height: 600px;' src='../img/281.png' width='100%' ><br>",
+
+	    "Recommendations": []
 
 	}
 

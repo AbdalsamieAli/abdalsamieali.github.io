@@ -346,7 +346,9 @@
             "url": "/posts/no27.html",
             "nodiscripte": 1,
             "index": 26,
-            "content":	"I'm happy to share one of my practial projects: 66/11 kV Substation Protection & Coordination Scheme.<br><br>In this project, Idesigned and tested comprehensive protection scheme using Siemens relays, focusing on two main challenges: Differential Protection and Overcurrent Coordination.<br><img style='margin: .2em;  max-height: 600px;' src='../img/271.png' width='100%' ><br><br>Experimental Setup:<br> * Transformer & Busbar Protection:<br>Implemented Differential Protection (87T/87B) using the Siemens 7UT633/635 relay.<br> * Feeder & Backup Protection: <br>Used the Siemens 7SJ80 relays for Feeder Overcurrent (50N/51P).<br> * Overcurrent Coordination:<br>Feeders (Load1/Load2) coordinated with transformer overcurrent element.<br> * Ground/Neutral Coordination (50G/50N):<br>Coordinate the Transformer Ground Instantaneous (50G) element and Feeder Neutral Instantaneous (50N) elements.<br><img style='margin: .2em;  max-height: 600px;' src='../img/272.png' width='100%' ><br><br>Sumulating protection grading and ensuring selectivity is one of the most fascinating (and tricky!) parts of power system protection engineering. Also I wrote this python script that calculate the triptime of overcurrent relay according to IEC 60255 Standard Characteristics<br><br>View the code: <a href=\"https://github.com/AbdalsamieAli/Algorithms/tree/main/IDMT\">here</a><br><br>"
+            "content":	"I'm happy to share one of my practial projects: 66/11 kV Substation Protection & Coordination Scheme.<br><br>In this project, Idesigned and tested comprehensive protection scheme using Siemens relays, focusing on two main challenges: Differential Protection and Overcurrent Coordination.<br><img style='margin: .2em;  max-height: 600px;' src='../img/271.png' width='100%' ><br><br>Experimental Setup:<br> * Transformer & Busbar Protection:<br>Implemented Differential Protection (87T/87B) using the Siemens 7UT633/635 relay.<br> * Feeder & Backup Protection: <br>Used the Siemens 7SJ80 relays for Feeder Overcurrent (50N/51P).<br> * Overcurrent Coordination:<br>Feeders (Load1/Load2) coordinated with transformer overcurrent element.<br> * Ground/Neutral Coordination (50G/50N):<br>Coordinate the Transformer Ground Instantaneous (50G) element and Feeder Neutral Instantaneous (50N) elements.<br><img style='margin: .2em;  max-height: 600px;' src='../img/272.png' width='100%' ><br><br>Sumulating protection grading and ensuring selectivity is one of the most fascinating (and tricky!) parts of power system protection engineering. Also I wrote this python script that calculate the triptime of overcurrent relay according to IEC 60255 Standard Characteristics<br><br>View the code: <a href=\"https://github.com/AbdalsamieAli/Algorithms/tree/main/IDMT\">here</a><br><br>",
+
+	    "Recommendations": [28, 29, 25, 18, 8]
 
 
 	}, {
@@ -355,8 +357,29 @@
             "url": "/posts/no28.html",
             "nodiscripte": 0,
             "index": 27,
-            "content":	"A classification that describes the electrical connection of a transformer's primary and secondary windings (star, delta), as well as the phase displacement between their corresponding line voltages.<br><br>It is represented by a combination of letters and a clock number, such as Dyn11. <br><br>This number represent the phase shift between the high and low voltages in a clock phase analogy, The voltage vector of the high voltage winding is assumed to be always pointing to the 12 o'clock as fixed refinance point.<br><br><img style='margin: .2em;  max-height: 600px;' src='../img/281.png' width='100%' ><br>"
+            "content":	"A classification that describes the electrical connection of a transformer's primary and secondary windings (star, delta), as well as the phase displacement between their corresponding line voltages.<br><br>It is represented by a combination of letters and a clock number, such as Dyn11. <br><br>This number represent the phase shift between the high and low voltages in a clock phase analogy, The voltage vector of the high voltage winding is assumed to be always pointing to the 12 o'clock as fixed refinance point.<br><br><img style='margin: .2em;  max-height: 600px;' src='../img/281.png' width='100%' ><br>",
 
+	    "Recommendations": [24, 12, 23, 22, 11]
+
+	}, {
+	    "date":"2026-12-15",
+            "title": "Directional Overcurrent Protection Scheme Using ETAP",
+            "url": "/posts/no29.html",
+            "nodiscripte": 0,
+            "index": 28,
+            "content":	"I’m pleased to share one of my recent power system protection projects: the design, implementation, and analysis of a Directional Overcurrent Protection Scheme (ANSI 67/67N) using ETAP.<br><br>The objective of this study was to investigate the application of directional overcurrent relays in a power system and understand how they improve protection selectivity, particularly in systems with multiple sources and bidirectional power flow.<br><br>I implemented Directional Overcurrent Protection (67/67N) using the Siemens 7SJ81 relay.<br><br><img style='margin: .2em;  max-height: 600px;' src='../img/291.png' width='100%' ><br>",
+
+	    "Recommendations": [29, 26, 25, 18, 8]
+
+	}, {
+	    "date":"2026-12-15",
+            "title": "Transmission Line Distance Protection Scheme Using ETAP",
+            "url": "/posts/no30.html",
+            "nodiscripte": 0,
+            "index": 29,
+            "content":	"Distance protection is one of the most widely used protection methods for high-voltage transmission lines. It measures local voltage and current to compute apparent impedance (Z=V/I), which is proportional to fault distance since line impedance is roughly constant per kilometer. <br><br>I am pleased to share my latest project: Implementation and Analysis of a Transmission Line Mho Distance Protection Scheme (ANSI 21) using ETAP and SEL-421 Protection Relay.<br><br><img style='margin: .2em;  max-height: 600px;' src='../img/301.png' width='100%' ><br><br>Protection Scheme Configuration<br><br>•  Line 1 – Two-Zone Distance Protection<br><br>Zone 1: 80% of the protected line length (instantaneous operation).<br>Zone 2: 120% of the protected line length, with a time delay of 400 ms (60 cycles).<br><br><img style='margin: .2em;  max-height: 600px;' src='../img/302.png' width='100%' ><br><br><br>•  Line 2 – Three-Zone Distance Protection<br><br>Zone 1: 80% of the protected line length (instantaneous operation).<br>Zone 2: 120% of the protected line length, with a time delay of 400 ms (20 cycles).<br>Zone 3: 30% of the protected line length in the reverse direction (looking back toward Line 1), with a time delay of 1.2 seconds (60 cycles).<br><br><img style='margin: .2em;  max-height: 600px;' src='../img/303.png' width='100%' ><br><br>This project strengthened my understanding of transmission line protection and the practical application of distance relay protection principles.",
+
+	    "Recommendations": [28, 26, 25, 18, 8]
 
 	}
 
